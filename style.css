@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI';
+  background-color: rgb(228, 214, 232);
+  padding: 20px;
+}
+
+.container {
+  width: 800px;
+  margin: auto;
+  background: rgb(45, 77, 218);
+  padding: 20px;
+  border-radius: 10px;
+  
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form, #search {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, textarea, select, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #7228a7;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+button:hover {
+  background-color: #882170;
+}
+
+.task {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  background-color: #fafafa;
+  position: relative;
+}
+
+.task-actions {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.task-actions button {
+  margin-left: 5px;
+}
+
+table{
+  width: 100%;
+  text-align: center;
+  margin: 10px 0 ;
+}
+table th{
+  text-transform: uppercase;
+}
+th ,td {
+  padding: 5px;
+}

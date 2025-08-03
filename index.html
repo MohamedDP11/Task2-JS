@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>ToDo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>ToDo App</h1>
+
+    <form id="taskForm">
+      <input type="text" id="title" placeholder="Title" required />
+      <textarea id="description" placeholder="Description"></textarea>
+
+      <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+
+      <select id="status">
+        <option value="To Do">To Do</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Done">Done</option>
+      </select>
+
+      <input type="file" id="image" accept="image/*" />
+      <button type="submit" id="submit">Creat</button>
+    </form>
+
+    <input type="text" id="search" placeholder="Search" />
+
+    <table>
+      <tr>
+        <th>Title</th>
+        <th>description</th>
+        <th>priority</th>
+        <th>status</th>
+        <th>update</th>
+        <th>delete</th>
+      </tr>
+      <tbody id="tbod">
+        <tr>
+          <td>task1</td>
+          <td>lison cours</td>
+          <td>lison cours</td>
+          <td>lison cours</td>
+          <td><button id="update">Update</button></td>
+          <td><button id="delete">Delete</button></td>
+        </tr>
+      </tbody>
+
+
+    </table>
+  </div>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
